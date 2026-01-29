@@ -1,0 +1,212 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<CircuitProject xmlns="http://LogicCircuit.net/2.0.0.14/CircuitProject.xsd">
+	<Project ProjectId="807d2428-5c1c-4c38-b3aa-066efb1e29a5" Name="电路项目" LogicalCircuitId="fb300fdd-1eaf-4535-8029-8c56b08c69d1" />
+	<LogicalCircuit LogicalCircuitId="fb300fdd-1eaf-4535-8029-8c56b08c69d1" Name="主模块" Notation="Main" />
+	<LogicalCircuit LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" Name="Xor" Notation="Circuit" />
+	<LogicalCircuit LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" Name="HA" Notation="HA" />
+	<LogicalCircuit LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" Name="FA" Notation="FA" />
+	<LogicalCircuit LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" Name="Circuit" Notation="8Badder" />
+	<Pin PinId="819563d2-0a61-4405-a240-f210a70feb8c" CircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" Name="x" JamNotation="A" />
+	<Pin PinId="f0383b1e-a151-4506-ab12-64cb07bbc19d" CircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" Name="x1" JamNotation="B" />
+	<Pin PinId="e1d783ad-2d42-4d40-bb74-24ebf31cdbe8" CircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" PinType="Output" PinSide="Right" Name="q" JamNotation="Xor" />
+	<Pin PinId="0db2948e-0a17-41f2-93af-c15ff16d9784" CircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" Name="x" JamNotation="A" />
+	<Pin PinId="ea8ec371-ec1f-403f-bd9e-12718a0bcb47" CircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" PinType="Output" PinSide="Right" Name="q" JamNotation="S" />
+	<Pin PinId="238abe88-f06f-496b-90dc-17e232ffea8d" CircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" PinType="Output" PinSide="Right" Name="q1" JamNotation="CO" />
+	<Pin PinId="a9432815-340e-41cc-b15f-b987ca9f6256" CircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" Name="x1" JamNotation="B" />
+	<Pin PinId="2e3f81c6-d418-41e3-9560-e7c544318e76" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" Name="x" JamNotation="CI" />
+	<Pin PinId="2c40bab9-43a0-4a67-bf50-c94c853830e7" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" Name="x1" JamNotation="A" />
+	<Pin PinId="e628131c-4bef-4270-adca-f1d14068ea18" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" Name="x2" JamNotation="B" />
+	<Pin PinId="a83ad976-2c30-4118-9208-def8d3bdeaa4" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" PinType="Output" PinSide="Right" Name="q" JamNotation="CO" />
+	<Pin PinId="6d79065b-fa5c-4462-9076-d803cc6ce7f0" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" PinType="Output" PinSide="Right" Name="q1" JamNotation="S" />
+	<Pin PinId="b444f81c-237a-4ce5-9c70-2494f248060a" CircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" Name="x" JamNotation="CI" />
+	<Pin PinId="21c9c9ad-ac24-406f-9c34-9ad2e7e4dfba" CircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" PinType="Output" PinSide="Right" Name="q" JamNotation="CO" />
+	<Pin PinId="8e509f59-9743-4595-84aa-497bf95d075c" CircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" BitWidth="8" PinType="Output" PinSide="Right" Name="q1" JamNotation="s" />
+	<Pin PinId="f189bd2f-3c1a-4aa8-8450-b71661c603e5" CircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" BitWidth="8" Name="x1" JamNotation="B" />
+	<Pin PinId="9e0bd4bb-f974-44bd-b591-54f0544c65d9" CircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" BitWidth="8" Name="x2" JamNotation="A" />
+	<CircuitButton CircuitButtonId="122d6ada-c0e4-45e0-b6ca-162d0a8a62ed" IsToggle="True" />
+	<CircuitButton CircuitButtonId="847dd434-5f03-4ea7-acda-66a19008d51a" IsToggle="True" />
+	<Splitter SplitterId="1aa5bc1a-076b-42c9-aeee-1424bdeacf7d" BitWidth="8" PinCount="8" Clockwise="True" />
+	<Splitter SplitterId="552308d8-79cb-4611-9dac-cd8119c1967c" BitWidth="8" PinCount="8" Clockwise="True" />
+	<Splitter SplitterId="6a7bdfc4-9dac-4fbb-a3c2-5aea0ee1f2b2" BitWidth="8" PinCount="8" />
+	<CircuitSymbol CircuitSymbolId="d95016c1-c548-4bb4-a368-729eb2abce57" CircuitId="00000000-0000-0000-0000-000000040200" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X="54" Y="25" />
+	<CircuitSymbol CircuitSymbolId="f49aa61c-cd1e-4246-96df-2fb0dc20f090" CircuitId="00000000-0000-0000-0000-000000030200" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X="60" Y="28" />
+	<CircuitSymbol CircuitSymbolId="93f5401c-274c-4982-b10b-c263e296e4e5" CircuitId="00000000-0000-0000-0000-000000040200" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X="54" Y="31" />
+	<CircuitSymbol CircuitSymbolId="7bfc9f1d-a053-43b3-b601-428fece485a9" CircuitId="00000000-0000-0000-0000-000000020101" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X="49" Y="30" />
+	<CircuitSymbol CircuitSymbolId="8e949d51-29c3-412c-b867-86eeaf6f9624" CircuitId="00000000-0000-0000-0000-000000020101" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X="49" Y="26" />
+	<CircuitSymbol CircuitSymbolId="55deb080-73da-4a58-a47d-5caf15e318fb" CircuitId="819563d2-0a61-4405-a240-f210a70feb8c" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X="40" Y="25" />
+	<CircuitSymbol CircuitSymbolId="8abc5245-8031-4a7c-a5ef-46b412035b1b" CircuitId="f0383b1e-a151-4506-ab12-64cb07bbc19d" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X="40" Y="27" />
+	<CircuitSymbol CircuitSymbolId="a6f6ba1f-cba6-4ad0-bf4a-ee1493f2296a" CircuitId="e1d783ad-2d42-4d40-bb74-24ebf31cdbe8" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X="65" Y="29" />
+	<CircuitSymbol CircuitSymbolId="143fa61e-0537-4ae3-bbae-b92ff8411733" CircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X="38" Y="21" />
+	<CircuitSymbol CircuitSymbolId="42b5abcf-794c-4a56-9471-9b40751e4ab4" CircuitId="0db2948e-0a17-41f2-93af-c15ff16d9784" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X="29" Y="21" />
+	<CircuitSymbol CircuitSymbolId="e86d9830-0123-4d63-ac84-9caacef42252" CircuitId="ea8ec371-ec1f-403f-bd9e-12718a0bcb47" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X="43" Y="22" />
+	<CircuitSymbol CircuitSymbolId="d22ebb17-bffb-4e5c-992e-183f4a89d5d5" CircuitId="238abe88-f06f-496b-90dc-17e232ffea8d" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X="43" Y="27" />
+	<CircuitSymbol CircuitSymbolId="76b065a5-5032-4855-a817-bb4060672d38" CircuitId="a9432815-340e-41cc-b15f-b987ca9f6256" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X="29" Y="23" />
+	<CircuitSymbol CircuitSymbolId="72d1eb30-62bb-4155-b3c8-4d46b42a932f" CircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" LogicalCircuitId="fb300fdd-1eaf-4535-8029-8c56b08c69d1" X="29" Y="16" />
+	<CircuitSymbol CircuitSymbolId="070a888a-8b5a-4035-8ffe-2dd22101fe67" CircuitId="122d6ada-c0e4-45e0-b6ca-162d0a8a62ed" LogicalCircuitId="fb300fdd-1eaf-4535-8029-8c56b08c69d1" X="25" Y="16" />
+	<CircuitSymbol CircuitSymbolId="d2d08529-dd3d-4700-b356-43385e55417d" CircuitId="847dd434-5f03-4ea7-acda-66a19008d51a" LogicalCircuitId="fb300fdd-1eaf-4535-8029-8c56b08c69d1" X="25" Y="18" />
+	<CircuitSymbol CircuitSymbolId="56d73037-e215-4046-816c-a9a01873b182" CircuitId="00000000-0000-0000-0000-000000080100" LogicalCircuitId="fb300fdd-1eaf-4535-8029-8c56b08c69d1" X="34" Y="16" />
+	<CircuitSymbol CircuitSymbolId="09729d30-aa02-4961-b9e4-5c9b5eaeb04a" CircuitId="00000000-0000-0000-0000-000000080100" LogicalCircuitId="fb300fdd-1eaf-4535-8029-8c56b08c69d1" X="34" Y="18" />
+	<CircuitSymbol CircuitSymbolId="b01fdc9d-9ebd-44da-9ef4-590ec836a29c" CircuitId="00000000-0000-0000-0000-000000040200" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X="38" Y="26" />
+	<CircuitSymbol CircuitSymbolId="f92886fb-74a4-4895-ab42-ab12a776d7d8" CircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X="26" Y="11" />
+	<CircuitSymbol CircuitSymbolId="036cf3d9-ba3f-469d-bf38-a4682625afe2" CircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X="31" Y="9" />
+	<CircuitSymbol CircuitSymbolId="7dfe2cc9-d311-4f2b-b346-8f1853a81274" CircuitId="00000000-0000-0000-0000-000000030200" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X="36" Y="11" />
+	<CircuitSymbol CircuitSymbolId="f2c8db3a-5626-4480-9855-673279172640" CircuitId="2e3f81c6-d418-41e3-9560-e7c544318e76" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X="22" Y="9" />
+	<CircuitSymbol CircuitSymbolId="5b852904-93d1-4bce-8e78-03b2fc660e2c" CircuitId="2c40bab9-43a0-4a67-bf50-c94c853830e7" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X="22" Y="11" />
+	<CircuitSymbol CircuitSymbolId="0da8e234-17b8-49af-b519-1fe25c3fc17d" CircuitId="e628131c-4bef-4270-adca-f1d14068ea18" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X="22" Y="13" />
+	<CircuitSymbol CircuitSymbolId="093144b8-631e-4aa0-810e-aaa259bcdea0" CircuitId="a83ad976-2c30-4118-9208-def8d3bdeaa4" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X="41" Y="12" />
+	<CircuitSymbol CircuitSymbolId="9f780d64-6bb0-46ef-9856-22d35de1fdca" CircuitId="6d79065b-fa5c-4462-9076-d803cc6ce7f0" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X="41" Y="9" />
+	<CircuitSymbol CircuitSymbolId="6890d79f-4fe7-4ea9-8b16-178b7c0043ab" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="53" Y="33" Rotation="Right" />
+	<CircuitSymbol CircuitSymbolId="2072c11c-1a63-4b4f-bae6-8ad5146712bf" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="59" Y="33" Rotation="Right" />
+	<CircuitSymbol CircuitSymbolId="e3a167aa-b895-4859-8095-22f7b3f39fcf" CircuitId="1aa5bc1a-076b-42c9-aeee-1424bdeacf7d" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="9" Y="4" />
+	<CircuitSymbol CircuitSymbolId="c8cb044f-e109-4f49-bb66-7a690b8481a0" CircuitId="552308d8-79cb-4611-9dac-cd8119c1967c" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="9" Y="21" />
+	<CircuitSymbol CircuitSymbolId="77d05533-d834-4c45-9f83-a39ce4c1e979" CircuitId="b444f81c-237a-4ce5-9c70-2494f248060a" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="64" Y="31" Rotation="Down" />
+	<CircuitSymbol CircuitSymbolId="45d0e143-432d-45f5-925a-36f626a10dc9" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="17" Y="33" Rotation="Right" />
+	<CircuitSymbol CircuitSymbolId="c5f9d3ba-e18e-4b66-983d-228edab37255" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="23" Y="33" Rotation="Right" />
+	<CircuitSymbol CircuitSymbolId="e0511d55-5673-458e-bab7-6c57e752113d" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="29" Y="33" Rotation="Right" />
+	<CircuitSymbol CircuitSymbolId="d5be8e44-5703-4268-9e96-3e4eed5628e2" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="35" Y="33" Rotation="Right" />
+	<CircuitSymbol CircuitSymbolId="3822667f-19d9-474b-ab28-ec4d464b1d41" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="41" Y="33" Rotation="Right" />
+	<CircuitSymbol CircuitSymbolId="baf57a5f-f47c-44cc-b996-fc86c36b9ef6" CircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="47" Y="33" Rotation="Right" />
+	<CircuitSymbol CircuitSymbolId="32531b22-d2c7-40f4-9780-2b58c9dc01f3" CircuitId="21c9c9ad-ac24-406f-9c34-9ad2e7e4dfba" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="16" Y="39" Rotation="Right" />
+	<CircuitSymbol CircuitSymbolId="889844fc-e25a-4963-a444-d0ce70e43d0d" CircuitId="6a7bdfc4-9dac-4fbb-a3c2-5aea0ee1f2b2" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="39" Y="47" Rotation="Right" />
+	<CircuitSymbol CircuitSymbolId="83299f7a-495b-4ed2-b401-e2a97bcdb833" CircuitId="8e509f59-9743-4595-84aa-497bf95d075c" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="39" Y="55" Rotation="Right" />
+	<CircuitSymbol CircuitSymbolId="eeae3d07-aa3e-4ed0-b151-e183140da1ca" CircuitId="f189bd2f-3c1a-4aa8-8450-b71661c603e5" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="4" Y="24" />
+	<CircuitSymbol CircuitSymbolId="1550c6f7-346d-4a6d-b0eb-7b3aad504e5c" CircuitId="9e0bd4bb-f974-44bd-b591-54f0544c65d9" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X="4" Y="7" />
+	<Wire WireId="194c5630-1a7f-4d01-9107-34b0ee2b17a9" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="57" Y1="27" X2="58" Y2="27" />
+	<Wire WireId="2d2974e6-ed53-4254-8297-d8bd523f991e" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="58" Y1="31" X2="58" Y2="32" />
+	<Wire WireId="4cf8af0c-906a-437e-b15c-1de2a2b1ac88" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="58" Y1="32" X2="58" Y2="33" />
+	<Wire WireId="cabab63d-050c-46a2-94f7-5a1f341fa3f4" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="58" Y1="33" X2="57" Y2="33" />
+	<Wire WireId="918bbd58-16c5-4a6a-a6d9-bf8cf3c5fec9" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="54" Y1="34" X2="45" Y2="34" />
+	<Wire WireId="053b2369-3ceb-4108-a151-eb6367c47193" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="63" Y1="30" X2="65" Y2="30" />
+	<Wire WireId="a616e57d-01ac-4282-8457-823b35c7f912" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="45" Y1="28" X2="42" Y2="28" />
+	<Wire WireId="51519055-233a-46b1-8263-a5d33b2ce34e" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="54" Y1="26" X2="47" Y2="26" />
+	<Wire WireId="83995b20-fa7b-4afe-a55d-f81b3ec924c0" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="47" Y1="26" X2="42" Y2="26" />
+	<Wire WireId="b84caed9-b73d-428e-a653-df218c81e52a" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="60" Y1="31" X2="58" Y2="31" />
+	<Wire WireId="c8d6e537-8f28-4fcc-882b-57d5706b7f1a" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="49" Y1="32" X2="47" Y2="32" />
+	<Wire WireId="7ee0d0bb-731d-4c9a-ae10-52f0f15893cf" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="45" Y1="34" X2="45" Y2="28" />
+	<Wire WireId="978dbe8f-5d30-473a-9a39-d088ea5548be" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="54" Y1="28" X2="52" Y2="28" />
+	<Wire WireId="6716172d-0d76-4e5e-853e-a285b68b15d7" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="49" Y1="28" X2="45" Y2="28" />
+	<Wire WireId="8160e9c7-145b-4d9a-abcb-4666af6cdd3b" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="54" Y1="32" X2="52" Y2="32" />
+	<Wire WireId="04bad14b-ba4d-4bf0-8fe3-57c68241c0ce" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="47" Y1="32" X2="47" Y2="26" />
+	<Wire WireId="6c95c733-7617-4f7c-b737-b7d0ba21fbf6" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="58" Y1="29" X2="60" Y2="29" />
+	<Wire WireId="296d9a6a-2dda-430f-97b7-f73cbef00bfd" LogicalCircuitId="e0b3c6c2-7aea-4097-800b-49da4e9f4aa2" X1="58" Y1="27" X2="58" Y2="29" />
+	<Wire WireId="95be1692-5802-442e-af01-205ba3289849" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X1="38" Y1="22" X2="34" Y2="22" />
+	<Wire WireId="b635b162-c3a3-4cd8-9090-749284558548" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X1="38" Y1="24" X2="36" Y2="24" />
+	<Wire WireId="f1d05148-1f31-4419-97c9-de3187a00d2c" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X1="34" Y1="22" X2="31" Y2="22" />
+	<Wire WireId="23b1afdf-de62-49e2-89e5-282f7eb4d97c" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X1="36" Y1="24" X2="32" Y2="24" />
+	<Wire WireId="1a394272-5a97-4bc7-8cdf-7553ef9cf74f" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X1="38" Y1="27" X2="36" Y2="27" />
+	<Wire WireId="2c179eff-d206-48d5-9018-bd5f8a142537" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X1="36" Y1="27" X2="36" Y2="24" />
+	<Wire WireId="98781ffd-2415-4771-80e5-a47d9f5651de" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X1="38" Y1="29" X2="34" Y2="29" />
+	<Wire WireId="6679f9de-96df-4017-aff5-1b4c210a1529" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X1="34" Y1="29" X2="34" Y2="22" />
+	<Wire WireId="2f7a2e8e-9fc8-4505-9012-5083d4d09248" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X1="32" Y1="24" X2="31" Y2="24" />
+	<Wire WireId="d0c7c86a-0858-411b-8190-fc59778bd4c1" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X1="41" Y1="23" X2="43" Y2="23" />
+	<Wire WireId="c83c68ec-021d-41c1-bb6f-855986b20616" LogicalCircuitId="fdaab81a-cec1-47aa-9446-d4c044d69047" X1="41" Y1="28" X2="43" Y2="28" />
+	<Wire WireId="2ab7a35c-19fe-48a8-8e4f-dd4cf8fee3b1" LogicalCircuitId="fb300fdd-1eaf-4535-8029-8c56b08c69d1" X1="29" Y1="17" X2="27" Y2="17" />
+	<Wire WireId="c6a392cc-fb19-4d3d-9ebd-e6bfa45572e8" LogicalCircuitId="fb300fdd-1eaf-4535-8029-8c56b08c69d1" X1="29" Y1="19" X2="27" Y2="19" />
+	<Wire WireId="e2b9913b-5ed1-47f5-9d28-aa2e6dd2ed12" LogicalCircuitId="fb300fdd-1eaf-4535-8029-8c56b08c69d1" X1="32" Y1="17" X2="34" Y2="17" />
+	<Wire WireId="2670f213-6324-472c-945d-de87848f3d1c" LogicalCircuitId="fb300fdd-1eaf-4535-8029-8c56b08c69d1" X1="32" Y1="19" X2="34" Y2="19" />
+	<Wire WireId="9f78f326-6d9d-412d-affe-7114cf13c989" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X1="26" Y1="12" X2="24" Y2="12" />
+	<Wire WireId="c7196371-d9fc-4d55-afc4-8dba281e857f" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X1="31" Y1="10" X2="24" Y2="10" />
+	<Wire WireId="3cef0d5d-a901-4e28-94fc-66179272af8f" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X1="29" Y1="12" X2="31" Y2="12" />
+	<Wire WireId="b0c56891-6369-4dde-b6cc-b9af2804367d" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X1="34" Y1="10" X2="41" Y2="10" />
+	<Wire WireId="966c48ad-34e0-471f-856b-72e0b72bb8af" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X1="34" Y1="12" X2="36" Y2="12" />
+	<Wire WireId="7ed158e4-3cf6-470f-882f-1f1932f58322" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X1="36" Y1="14" X2="29" Y2="14" />
+	<Wire WireId="81211768-73fd-41e9-bf6a-2af96687354e" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X1="39" Y1="13" X2="41" Y2="13" />
+	<Wire WireId="e13287e7-f053-4e28-b1bb-3125da8f6385" LogicalCircuitId="51ac259f-31cd-49f7-bf70-4110c31dd576" X1="26" Y1="14" X2="24" Y2="14" />
+	<Wire WireId="df1ce24c-a02a-4aa5-a626-5395f20addfd" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="55" Y1="34" X2="55" Y2="32" />
+	<Wire WireId="145054d3-c40f-454d-b30f-f9c1f43fa7ea" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="55" Y1="32" X2="57" Y2="32" />
+	<Wire WireId="f7580998-e81e-4619-bea5-d1f093249e2d" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="57" Y1="32" X2="57" Y2="39" />
+	<Wire WireId="f67c7825-4366-4e9c-8436-c963ad415d3c" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="57" Y1="39" X2="59" Y2="39" />
+	<Wire WireId="19ce2009-d5b0-4bad-9208-336ca8b4ca4c" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="59" Y1="37" X2="59" Y2="39" />
+	<Wire WireId="e47c7a7b-bc67-4958-a5ff-4749f90b16cf" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="61" Y1="34" X2="61" Y2="32" />
+	<Wire WireId="a926eeca-48ff-4926-8b30-b7034fff7206" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="61" Y1="32" X2="64" Y2="32" />
+	<Wire WireId="679f532d-fd00-46a8-ae08-47c616c0ae77" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="60" Y1="34" X2="60" Y2="5" />
+	<Wire WireId="ba9f5cc9-fb82-4cbf-af1e-d1fa16354a28" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="60" Y1="5" X2="10" Y2="5" />
+	<Wire WireId="4cbe4236-029d-48ad-8509-fdcfdfc43e24" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="53" Y1="37" X2="53" Y2="39" />
+	<Wire WireId="25805dfb-1223-415b-a953-8bc39dd23ea5" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="53" Y1="39" X2="51" Y2="39" />
+	<Wire WireId="6fad6da3-c88e-40ce-8713-69d8c3ca15a1" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="51" Y1="39" X2="51" Y2="32" />
+	<Wire WireId="4f368149-1c17-4d37-8d9f-ad30d109ead1" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="51" Y1="32" X2="49" Y2="32" />
+	<Wire WireId="0bb21dd0-8a2a-460c-980c-8a14308c2c08" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="49" Y1="32" X2="49" Y2="34" />
+	<Wire WireId="96c848b9-d3c8-4a24-806f-fcabbb9918dd" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="47" Y1="37" X2="47" Y2="39" />
+	<Wire WireId="5b7fc3c9-282a-49d3-9f16-b7df9a2165ec" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="47" Y1="39" X2="45" Y2="39" />
+	<Wire WireId="22c52de3-a6b1-4571-9716-3e5ba5d65a45" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="45" Y1="39" X2="45" Y2="32" />
+	<Wire WireId="12279fc0-ad41-4062-a92a-5cff1aa43f37" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="45" Y1="32" X2="43" Y2="32" />
+	<Wire WireId="a5f698ec-767d-4870-bb5c-5fdbd9653dba" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="43" Y1="32" X2="43" Y2="34" />
+	<Wire WireId="aec59553-ff10-48e3-86e0-aba5fc6f7257" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="41" Y1="37" X2="41" Y2="39" />
+	<Wire WireId="c74ceef4-3191-4c5d-a45a-8c36a9e112fb" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="41" Y1="39" X2="39" Y2="39" />
+	<Wire WireId="84a10689-74af-4e39-a031-14ae259c97a0" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="39" Y1="39" X2="39" Y2="32" />
+	<Wire WireId="7ac95341-a1a4-477c-acf0-37cbe00c17c3" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="39" Y1="32" X2="37" Y2="32" />
+	<Wire WireId="81729bba-515b-4552-851a-043921f38c48" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="37" Y1="32" X2="37" Y2="34" />
+	<Wire WireId="acf11ebb-c1db-4c0a-bd30-1fee20611b79" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="35" Y1="37" X2="35" Y2="39" />
+	<Wire WireId="370ae352-189f-48fb-8422-75b9c55204a6" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="35" Y1="39" X2="33" Y2="39" />
+	<Wire WireId="501a7221-0eaf-436d-9eea-598997fc4a1a" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="33" Y1="39" X2="33" Y2="32" />
+	<Wire WireId="1f5afa93-1034-4ac5-ac51-47a3600a83a1" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="33" Y1="32" X2="31" Y2="32" />
+	<Wire WireId="4e7da3c7-3a66-41ae-bd7a-63c2d060f7d1" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="31" Y1="32" X2="31" Y2="34" />
+	<Wire WireId="712715ef-8e34-45fb-9589-984dc5b9d060" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="29" Y1="37" X2="29" Y2="39" />
+	<Wire WireId="44dedfb1-b9a2-4fa4-9642-1aff73868bae" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="29" Y1="39" X2="27" Y2="39" />
+	<Wire WireId="27e3d8a2-2856-4770-bfef-6ebe29df2881" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="27" Y1="39" X2="27" Y2="32" />
+	<Wire WireId="48d5618c-9498-41f4-87a3-05d928f01a7a" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="27" Y1="32" X2="25" Y2="32" />
+	<Wire WireId="07402392-f757-43b9-b8b0-ccecf8435a02" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="25" Y1="32" X2="25" Y2="34" />
+	<Wire WireId="285a93ea-1019-4dc6-b5e5-cc8d8c0a26dd" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="23" Y1="37" X2="23" Y2="39" />
+	<Wire WireId="42a74be5-890f-415c-87d6-6dbe81eaefdd" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="23" Y1="39" X2="21" Y2="39" />
+	<Wire WireId="8dbcf25b-a214-4133-a2ac-61f6aaae91c5" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="21" Y1="39" X2="21" Y2="32" />
+	<Wire WireId="3ebc1fd1-62ea-4830-8216-5706b0854e5d" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="21" Y1="32" X2="19" Y2="32" />
+	<Wire WireId="b539ac65-be15-42bd-a95b-9df36b8dee5f" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="19" Y1="32" X2="19" Y2="34" />
+	<Wire WireId="b85991e1-557a-47aa-ab8c-729c29e134c9" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="17" Y1="37" X2="17" Y2="39" />
+	<Wire WireId="1ccaf8fc-456f-414a-940a-397d499cf9ef" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="54" Y1="34" X2="54" Y2="6" />
+	<Wire WireId="c00c8b86-cdc1-4067-a8bb-ec992774f687" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="54" Y1="6" X2="10" Y2="6" />
+	<Wire WireId="09736168-ae80-4689-8c1f-aa8cb521d490" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="10" Y1="7" X2="48" Y2="7" />
+	<Wire WireId="9f442065-1ace-4a01-b773-a27744f65777" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="48" Y1="7" X2="48" Y2="34" />
+	<Wire WireId="67f4c27d-588f-465c-9bd7-0e72a8f25e52" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="42" Y1="34" X2="42" Y2="8" />
+	<Wire WireId="671d1826-cc87-4b4d-9f50-9fa546a557c6" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="42" Y1="8" X2="10" Y2="8" />
+	<Wire WireId="e9510c08-76c3-48ee-962d-5ad0d63f14af" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="36" Y1="34" X2="36" Y2="9" />
+	<Wire WireId="f00283d0-e8e1-4cbb-bfb8-12d374de21db" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="36" Y1="9" X2="10" Y2="9" />
+	<Wire WireId="07696e3b-ad7b-471a-9199-c6275135810e" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="30" Y1="34" X2="30" Y2="10" />
+	<Wire WireId="a7d1e92e-6440-4e0c-86d8-4a2182aeb67f" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="30" Y1="10" X2="10" Y2="10" />
+	<Wire WireId="e3502206-16ce-424c-afa2-a6eb94f5fe4e" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="24" Y1="34" X2="24" Y2="11" />
+	<Wire WireId="44af7984-40a8-4bf8-bd2b-3b1082d80b8b" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="24" Y1="11" X2="10" Y2="11" />
+	<Wire WireId="c4b588a7-0092-44ca-8f86-0ab7b546f3bd" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="18" Y1="34" X2="18" Y2="12" />
+	<Wire WireId="3f2f9441-449c-4dbd-8f4e-ee1312474b45" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="18" Y1="12" X2="10" Y2="12" />
+	<Wire WireId="b172f780-5644-4cc9-965f-b6ade1435ece" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="59" Y1="34" X2="59" Y2="22" />
+	<Wire WireId="3651ef46-5b91-4734-83fd-4717c08bd2cd" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="59" Y1="22" X2="10" Y2="22" />
+	<Wire WireId="465773e4-5824-4f07-bc56-30f025e57ed4" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="53" Y1="34" X2="53" Y2="23" />
+	<Wire WireId="d394bc4d-5468-45d0-b5ba-04e81449fbfe" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="53" Y1="23" X2="10" Y2="23" />
+	<Wire WireId="4713404c-068b-4b4c-8386-73fba949f8f7" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="47" Y1="34" X2="47" Y2="24" />
+	<Wire WireId="d88c6c72-ba68-413a-a1f6-6201141c62a5" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="47" Y1="24" X2="10" Y2="24" />
+	<Wire WireId="efd300a0-3643-4546-b31f-9100fcfaae7d" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="41" Y1="34" X2="41" Y2="25" />
+	<Wire WireId="e16d86e2-8193-4cd6-96de-4ada9d98a41b" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="41" Y1="25" X2="10" Y2="25" />
+	<Wire WireId="25d42256-933c-492f-b595-b69165bd217a" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="35" Y1="34" X2="35" Y2="26" />
+	<Wire WireId="2f219f03-ace0-44e4-8398-afe493410b42" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="35" Y1="26" X2="10" Y2="26" />
+	<Wire WireId="d0248af4-5a32-4e17-9898-16302d207975" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="29" Y1="34" X2="29" Y2="27" />
+	<Wire WireId="c02be9f6-0fd9-4080-8ba7-07ecd2dde397" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="29" Y1="27" X2="10" Y2="27" />
+	<Wire WireId="1e369a4a-1319-47af-b1ad-a859b3f97949" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="23" Y1="34" X2="23" Y2="28" />
+	<Wire WireId="897c3c0a-f032-4f59-a732-66a845591a54" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="23" Y1="28" X2="10" Y2="28" />
+	<Wire WireId="5d872eec-b695-4226-8602-e333f29764bf" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="17" Y1="34" X2="17" Y2="29" />
+	<Wire WireId="74ee7d9a-3737-455d-8495-6aa97e7944ea" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="17" Y1="29" X2="10" Y2="29" />
+	<Wire WireId="d06e5e39-4a69-498e-98c5-3988d34d9fff" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="19" Y1="37" X2="19" Y2="47" />
+	<Wire WireId="8330248b-f085-4f81-b52c-88c0fefd70a1" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="19" Y1="47" X2="36" Y2="47" />
+	<Wire WireId="4dd79686-b11a-4c3f-b9b3-e05f5b220655" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="36" Y1="47" X2="36" Y2="51" />
+	<Wire WireId="1de41cee-6c61-44a3-a598-495bd189a8d6" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="25" Y1="37" X2="25" Y2="46" />
+	<Wire WireId="57145bfa-1c3a-4a20-94a5-17dfe0aee772" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="25" Y1="46" X2="37" Y2="46" />
+	<Wire WireId="ea104e16-d938-4ee2-8088-29f76558e5e8" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="37" Y1="46" X2="37" Y2="51" />
+	<Wire WireId="9be2e9e9-7749-4c0d-8d71-471999219f44" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="31" Y1="37" X2="31" Y2="45" />
+	<Wire WireId="604b68ed-23c0-4b8f-b2ad-f894f4332f01" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="31" Y1="45" X2="38" Y2="45" />
+	<Wire WireId="273a9ad1-57f2-4fed-a701-c8441f4bf738" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="38" Y1="45" X2="38" Y2="51" />
+	<Wire WireId="3af2ca4c-e9f8-45e9-abf3-a158a6bb9027" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="37" Y1="37" X2="37" Y2="44" />
+	<Wire WireId="3e032b90-03a3-42ae-8a72-be19d4dd5e59" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="37" Y1="44" X2="39" Y2="44" />
+	<Wire WireId="80637e0c-9ec6-4923-8ae2-17cb5b311068" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="39" Y1="44" X2="39" Y2="51" />
+	<Wire WireId="1609e210-51a5-4363-a418-e9b770de8676" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="43" Y1="37" X2="43" Y2="44" />
+	<Wire WireId="a76290e0-ecb2-4315-9ab8-5a62fc4ca209" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="43" Y1="44" X2="40" Y2="44" />
+	<Wire WireId="9b40d76f-36c6-4860-bb2d-98383a6e7eda" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="40" Y1="44" X2="40" Y2="51" />
+	<Wire WireId="59e76e59-dd01-436c-a723-be55a62f5a7c" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="49" Y1="37" X2="49" Y2="45" />
+	<Wire WireId="dcdf47fc-fe47-491d-873b-6c41775e992e" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="49" Y1="45" X2="41" Y2="45" />
+	<Wire WireId="32930402-d4ed-45d4-b974-0a365478277d" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="41" Y1="45" X2="41" Y2="51" />
+	<Wire WireId="d327eefc-a688-40d1-976a-14d7688b1779" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="55" Y1="37" X2="55" Y2="46" />
+	<Wire WireId="5d861c39-c36b-4524-b488-688e6d6feb8f" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="55" Y1="46" X2="42" Y2="46" />
+	<Wire WireId="e8193814-b0d0-47bc-a620-fc1ab261c03b" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="42" Y1="46" X2="42" Y2="51" />
+	<Wire WireId="e3e0e9da-9875-452e-8885-079132967f08" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="61" Y1="37" X2="61" Y2="47" />
+	<Wire WireId="419b6efd-c5c7-4d94-ad1f-959583587424" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="61" Y1="47" X2="43" Y2="47" />
+	<Wire WireId="a00a0bd7-228f-464e-8a22-1fd3e3e96804" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="43" Y1="47" X2="43" Y2="51" />
+	<Wire WireId="dde96bf8-e166-421b-912c-1c56cd74604f" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="40" Y1="52" X2="40" Y2="55" />
+	<Wire WireId="a85a6646-5d7c-4f30-babf-483036f37521" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="6" Y1="25" X2="9" Y2="25" />
+	<Wire WireId="552eba49-3f67-4236-81bf-d77264699997" LogicalCircuitId="9cae5b27-a293-454d-88db-30970f31e7b0" X1="9" Y1="8" X2="6" Y2="8" />
+</CircuitProject>
